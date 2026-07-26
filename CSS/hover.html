@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hover Effects Demo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <style>
+        /* General reset */
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        /* Heading hover */
+        h3 {
+            transition: all 0.3s ease;
+        }
+
+        h3:hover {
+            color: aqua;
+            font-size: 30px;
+        }
+
+        /* Navigation */
+        nav {
+            margin: 20px;
+        }
+
+        ul {
+            display: flex;
+            gap: 20px;
+            background-color: rgb(242, 255, 0);
+            padding: 10px;
+        }
+
+        li {
+            list-style: none;
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+
+        li:hover {
+            color: red;
+        }
+
+        li i {
+            margin-right: 5px;
+        }
+
+        /* Box animation */
+        .a {
+            height: 100px;
+            width: 100px;
+            border: 2px solid red;
+            transition: all 0.5s ease;
+        }
+
+        .a:hover {
+            transform: rotate(360deg);
+            margin-left: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Hover is used to add side effects to HTML elements</h2>
+
+    <h3>Welcome</h3>
+
+    <nav>
+        <ul>
+            <li><i class="fa-regular fa-circle-user"></i> Profile</li>
+            <li>Home</li>
+            <li>Cart</li>
+        </ul>
+    </nav>
+
+    <div class="a"></div>
+
+</body>
+</html>

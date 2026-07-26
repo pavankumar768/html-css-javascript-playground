@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="heading">Lorem ipsum dolor sit.</h1>
+ 
+    <p class="course">Frontend</p>
+    <p class="course">Backend</p>
+ 
+    <h2>HTML</h2>
+   <h2>CSS</h2>
+ 
+   <h4 class="title">Java frameworks</h4>
+    <h4 class="title">Springboot</h4>
+     <h4 class="title">Hibernate</h4>
+    <script>
+//getelement by id
+  const data= document.getElementById("heading")
+  console.log(data)
+  console.log(data.textContent)
+ 
+  //getelement by classname
+   const data1=document.getElementsByClassName("course")
+  console.log(data1)
+ 
+console.log(data1[0].textContent)
+console.log(data1[1].textContent)
+ 
+ 
+//getelement by tagname
+ const data2=document.getElementsByTagName("h2")
+ console.log(data2)
+ console.log(data2[0].textContent)
+ console.log(data2[1].textContent)
+ 
+ 
+//  //queryselector
+      const data3=document.querySelector(".title")
+      console.log(data3)
+      console.log(data3.textContent)
+ 
+ 
+//queryselectorAll
+ 
+const data4=document.querySelectorAll(".title")
+console.log(data4)
+console.log(data4[0].textContent)
+console.log(data4[1].textContent)
+console.log(data4[2].textContent)
+ 
+ let res=document.createElement("p")
+ console.log(res)
+ res.textContent="hello"
+ 
+    </script>
+</body>
+</html>
+ 

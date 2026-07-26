@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+        }
+        nav{
+            width: 100%;
+            height: 60px;
+            background-color: rgb(0, 24, 52);
+            display: flex;
+            flex-direction: row;
+            justify-content:space-between ;
+            align-items: center;
+            position:fixed;
+
+        }
+        img{
+            height: 200px;
+        }
+        a{
+            text-decoration: none;
+            margin-right: 20px;
+            color: rgb(252, 89, 134);
+        }
+        a:hover{
+            color:papayawhip;
+            cursor: pointer;
+        }
+        button{
+            background-color: peachpuff;
+            margin: 10px;
+            padding: 4px;
+        }
+        .a{
+            width:100%;
+            height:90vh;
+            padding-top: 60px;
+            background-color: rgb(35, 206, 75);
+        }
+        .b{
+            width:100%;
+            height:90vh;
+            padding-top: 60px;
+            background-color: cornflowerblue;
+        }
+        .c{
+            width:100%;
+            height:150vh;
+            padding-top: 60px;
+            background-color: darkgoldenrod;
+        }
+ 
+        .d{
+            width:100%;
+            height:90vh;
+            padding-top: 60px;
+            background-color: hotpink;
+        }
+        h1{
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #e8a01b;
+    text-align: center;
+    text-shadow: 0px 0px 10px rgba(0,217,255,0.7);
+    
+}
+p{
+    font-size: 18px;
+    color: #000000;
+}
+li{
+    margin-bottom: 10px;
+    font-size: 18px;
+    color: #000000;
+}
+ul{
+    list-style-type: disc;
+    padding-left: 40px;
+}
+.footer {
+      background-color: #270c53;
+      color: white;
+      padding: 40px 20px;
+     margin-top: 0px;
+    }
+ 
+    .footer-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .footer-column h3 {
+      border-bottom: 2px solid #00bcd4;
+      padding-bottom: 10px;
+      margin-bottom: 15px;
+    }
+ 
+    .footer-column ul {
+      list-style: none;
+      padding: 0;
+    }
+ 
+    .footer-column ul li {
+      margin-bottom: 10px;
+    }
+ 
+    .footer-column ul li a {
+      color: #ccc;
+      text-decoration: none;
+    }
+ 
+    .footer-column ul li a:hover {
+      color: #00bcd4;
+    }
+ 
+    .footer-bottom {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 14px;
+      color: #aaa;
+    }
+
+
+
+
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <img src="logo_1.png" alt="">
+        </div>
+        <div>
+            <a href="#Home">Home</a>
+            <a href="#AboutUs">About Us</a>
+            <a href="#OurFeatures">Our Features</a>
+            <a href="#Services">Services</a>
+        </div>
+        <div>
+            <button>Login</button>
+            <button>Signin</button>
+        </div>
+    </nav>
+    <div class="a" id="Home">
+        <h1>Home</h1>
+        <p>
+            Welcome to TalkAssist AI — the future of intelligent communication and automated customer interaction. Our platform is designed to transform the way businesses and individuals connect through advanced Artificial Intelligence technology. From answering customer questions to handling phone calls automatically, TalkAssist AI delivers fast, smart, and reliable communication solutions 24/7.
+
+            With powerful voice and conversational AI capabilities, TalkAssist AI can make and receive calls, respond naturally to customers, provide instant information, schedule appointments, and handle support requests without human intervention. Whether it’s a small business or a large enterprise, our AI assistant helps improve customer experience while saving valuable time and operational costs.
+        </p>
+    </div>
+    <div class="b" id="AboutUs">
+        <h1>About Us</h1>
+        <p>
+           At TalkAssist AI, we believe communication should be smarter, faster, and more efficient. Our mission is to build intelligent AI-powered systems that help businesses automate conversations and provide seamless support experiences. We combine modern Artificial Intelligence, voice technology, and automation to create solutions that work like a real human assistant.
+
+           Our platform is designed to understand customer needs, respond intelligently, and manage conversations across calls and digital platforms. With continuous innovation and advanced AI learning, TalkAssist AI helps businesses improve productivity, customer satisfaction, and communication efficiency. 
+        </p>
+    </div>
+    <div class="c" id="OurFeatures">
+        <h1>Our Features</h1>
+        <h3>AI Call Handling</h3>
+        <p>
+          TalkAssist AI can automatically answer incoming calls and provide real-time responses to customer queries. The system understands natural language and communicates professionally just like a human support executive.  
+        </p>
+        <h3>Outgoing AI Calls</h3>
+        <p>
+            The platform can also make automated calls for appointment reminders, customer follow-ups, notifications, surveys, and business updates. This helps businesses stay connected with customers without manual effort.
+        </p>
+        <h3>24/7 Customer Support</h3>
+        <p>
+            Unlike traditional support systems, TalkAssist AI works continuously without breaks. Customers can receive support anytime, improving response time and overall service quality.
+        </p>
+        <h3>Smart Customer Interaction</h3>
+        <ul>
+            <li>Answer frequently asked questions</li>
+            <li>Handle customer complaints</li>
+            <li>Transfer calls when needed</li>
+            <li>Collect customer information</li>
+            <li>Provide product or service details</li>
+            <li>Book appointments and schedule meetings</li>
+        </ul>
+        <h3>Business Automation</h3>
+        <p>
+            TalkAssist AI reduces workload for customer support teams by automating repetitive tasks and managing multiple customer conversations at the same time. This increases efficiency and reduces operational costs.
+        </p>
+    </div>
+    <div class="d" id="Services">
+        <h1>Services</h1> 
+    <p>
+        We provide intelligent AI communication services for businesses, startups, customer support centers, educational platforms, and service-based industries. Our solutions include:
+    </p>
+    <ul >
+        <li>AI Voice Calling Systems</li>
+        <li>Automated Customer Support</li>
+        <li>AI Chat Assistance</li>
+        <li>Appointment Booking Systems</li>
+        <li>Smart Business Communication</li>
+        <li>Virtual AI Receptionist Services</li>
+        <li>Call Management Automation</li>
+    </ul>
+    <p>
+          TalkAssist AI is designed to help businesses deliver faster support, improve customer engagement, and create a smarter communication experience.  
+    </p>
+    </div>
+    <footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-column">
+            <h3>Quick Info</h3>
+            <ul>
+                <li><a href="#Home">Home</a></li>
+                <li><a href="#About">About Us</a></li>
+                <li><a href="#Features">Our Features</a></li>
+                <li><a href="#Services">Services</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3>AI Features</h3>
+            <ul>
+                <li><a>AI Call Handling</a></li>
+                <li><a>24/7 Customer Support</a></li>
+                <li><a>Smart AI Interaction</a></li>
+                <li><a>Business Automation</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3>Contact Us</h3>
+            <ul>
+                <li><a>Email: support@talkassistai.com</a></li>
+                <li><a>Phone: +91 9876543210</a></li>
+                <li><a>Hyderabad, Telangana</a></li>
+                <li><a>AI Communication Solutions</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3>Follow Us</h3>
+            <ul>
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">Twitter</a></li>
+                <li><a href="#">LinkedIn</a></li>
+                <li><a href="#">Facebook</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 TalkAssist AI | All Rights Reserved</p>
+        </div>
+
+    </div>
+</footer>
+</body>
+</html>

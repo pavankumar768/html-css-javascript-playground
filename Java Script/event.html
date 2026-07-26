@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .parent{
+            width: 200px;
+            height: 200px;
+            border
+            background-color: red;
+        }
+        .child{
+            width: 100px;
+            height: 100px;
+            margin-top: 10px;
+
+            background-color: blue;
+        }
+    </style>
+</head>
+<body>
+    <button onclick="console.log('click action executed')">log</button>
+    <button onclick="display()">Submit</button>
+    <button id="btnid">reset</button>
+    <div class="parent" id="one">
+        <div class="child" id="two"></div>
+    </div>
+    <script>
+        function display(){
+            console.log("display function executed")
+        }
+        let btn=document.getElementById("btnid")
+        /*btn.addEventListener("click",()=>{
+            console.log("event listener executed")
+        })*/
+        btn.addEventListener("dblclick",()=>{
+            console.log("dbl listener executed")
+        })
+        //mouseevent
+        btn.addEventListener("mouseup",()=>{
+            console.log("mouseup event executed")
+        })
+        btn.addEventListener("mousedown",()=>{
+            console.log("mousedown event executed")
+        })
+          
+    </script>
+</body>
+</html>

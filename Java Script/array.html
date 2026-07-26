@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // push()
+let a = [1, 2];
+a.push(3);
+console.log(a);
+
+// pop()
+let b = [1, 2, 3];
+b.pop();
+console.log(b);
+
+// unshift()
+let c = [2, 3];
+c.unshift(1);
+console.log(c);
+
+// shift()
+let d = [1, 2, 3];
+d.shift();
+console.log(d);
+
+// includes()
+let e = [10, 20, 30];
+console.log(e.includes(20));
+
+// indexOf()
+let f = [10, 20, 30];
+console.log(f.indexOf(30));
+
+// join()
+let g = ["HTML", "CSS", "JS"];
+console.log(g.join("-"));
+
+// reverse()
+let h = [1, 2, 3];
+h.reverse();
+console.log(h);
+
+// sort()
+let i = [5, 2, 8, 1];
+i.sort();
+console.log(i);
+
+// concat()
+let j1 = [1, 2];
+let j2 = [3, 4];
+console.log(j1.concat(j2));
+
+// slice()
+let k = [10, 20, 30, 40];
+console.log(k.slice(1, 3));
+
+// splice()
+let l = [1, 2, 3, 4];
+l.splice(1, 2);
+console.log(l);
+
+// map()
+let m = [1, 2, 3];
+let mapResult = m.map(num => num * 2);
+console.log(mapResult);
+
+// filter()
+let n = [1, 2, 3, 4, 5];
+let filterResult = n.filter(num => num % 2 == 0);
+console.log(filterResult);
+
+// reduce()
+let o = [1, 2, 3, 4];
+let sum = o.reduce((total, num) => total + num, 0);
+console.log(sum);
+
+// forEach()
+let p = [10, 20, 30];
+p.forEach(num => console.log(num));
+
+// find()
+let q = [5, 10, 15, 20];
+let findResult = q.find(num => num > 10);
+console.log(findResult);
+    </script>
+</body>
+</html>

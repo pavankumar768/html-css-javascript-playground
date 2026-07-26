@@ -1,0 +1,18 @@
+h1, h2, h3, h4, .b {
+    display: inline-block;
+     
+    padding: 5px 10px;
+}
+#a {
+    color: green;
+}
+.b {
+    color: blue;
+}
+h4 {
+    background-color: brown;
+}
+* {
+    margin: 0;
+    border: 2px solid black;
+}
